@@ -51,7 +51,7 @@ Sentin-Edge provides the below distinct layers of protection tailored for everyd
 •	Plain-Language Explanations: Powered by Gemma 4 2B (LiteRT-LM), the app doesn't just give a score; it explains why a video is suspicious (e.g., "Unnatural blinking patterns detected") in simple terms.
 
 
-How the Technology Works
+### How the Technology Works
 
 Sentin-Edge employs a multi-stage Forensic Pipeline to ensure maximum accuracy and zero latency:
 1. Forensic Pre-Scan
@@ -62,13 +62,13 @@ Using the LiteRT (formerly TFLite) runtime optimized for the Qualcomm Hexagon NP
 •	Biometric Tracking: ML Kit and HRNet track "liveness" signals, such as blink rates per minute and mouth movement synchronicity.
 •	Temporal Engine: A 20-frame rolling window monitors for "glitches" or landmark jitter that occur when a deepfake mask fails to align with the underlying face.
 3. The Signal Combiner
-All signals (visual score, biometric data, and metadata) are fused into a final Trust Score:
+All signals (visual score, biometric data, and metadata) are fused into a final Trust Score:\
 •	Green (≥ 0.8): Real/Trustworthy\
 •	Orange (0.5 – 0.7): Suspicious/Inconclusive\
-•	Red (< 0.5): Deepfake Detected\
+•	Red (< 0.5): Deepfake Detected
 
 
-Technical Stack & Architecture
+### Technical Stack & Architecture
 
 Built for the next generation of Android hardware, Sentin-Edge utilizes a high-performance stack:\
 •	Hardware Acceleration: Primary execution on the Snapdragon 8 Elite NPU, with intelligent fallback to Adreno GPU or XNNPACK CPU\
