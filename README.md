@@ -63,18 +63,18 @@ Using the LiteRT (formerly TFLite) runtime optimized for the Qualcomm Hexagon NP
 •	Temporal Engine: A 20-frame rolling window monitors for "glitches" or landmark jitter that occur when a deepfake mask fails to align with the underlying face.
 3. The Signal Combiner
 All signals (visual score, biometric data, and metadata) are fused into a final Trust Score:
-•	Green (≥ 0.8): Real/Trustworthy.
-•	Orange (0.5 – 0.7): Suspicious/Inconclusive.
-•	Red (< 0.5): Deepfake Detected.
+•	Green (≥ 0.8): Real/Trustworthy\
+•	Orange (0.5 – 0.7): Suspicious/Inconclusive\
+•	Red (< 0.5): Deepfake Detected\
 
 
 Technical Stack & Architecture
 
-Built for the next generation of Android hardware, Sentin-Edge utilizes a high-performance stack:
-•	Hardware Acceleration: Primary execution on the Snapdragon 8 Elite NPU, with intelligent fallback to Adreno GPU or XNNPACK CPU.
-•	Frameworks: Kotlin and Jetpack Compose for a modern, fluid UI; CameraX for high-speed frame capture.
-•	On-Device LLM: Uses LiteRT-LM to run Gemma 4 2B locally, ensuring that the "Forensic Explanation" feature remains 100% private.
-•	Privacy First: No cloud processing. All analysis happens locally on the device, ensuring biometric data never leaves the user's phone.
+Built for the next generation of Android hardware, Sentin-Edge utilizes a high-performance stack:\
+•	Hardware Acceleration: Primary execution on the Snapdragon 8 Elite NPU, with intelligent fallback to Adreno GPU or XNNPACK CPU\
+•	Frameworks: Kotlin and Jetpack Compose for a modern, fluid UI; CameraX for high-speed frame capture\
+•	On-Device LLM: Uses LiteRT-LM to run Gemma 4 2B locally, ensuring that the "Forensic Explanation" feature remains 100% private\
+•	Privacy First: No cloud processing. All analysis happens locally on the device, ensuring biometric data never leaves the user's phone\
 
 Real-time deepfake detection on Android. Upload a photo or video, scan a live camera feed, or run a background shield over your video calls — SentinEdge tells you if the face is AI-generated, entirely on-device.
 
